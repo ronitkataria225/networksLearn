@@ -57,7 +57,7 @@ int main(){
         return 2;
     }
 
-    printf("Server is listening: ");
+    printf("Server is listening: \n");
 
     int RECV = recv(new_fd, RECVBUFFER, sizeof(RECVBUFFER) - 1, 0);
     if (RECV == -1) {
@@ -69,8 +69,6 @@ int main(){
         RECVBUFFER[RECV] = '\0';
         printf("Received: %s\n", RECVBUFFER);
     }
-
-    
     
     close(new_fd);
     close(sockfd);
